@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/demo.gif" alt="Golden Live Island, para Samsung Galaxy" width="100%">
+<a href="docs/pt/video.mp4"><img src="docs/demo.gif" alt="Golden Live Island, para Samsung Galaxy" width="100%"></a>
 
 # Golden Live Island
 
@@ -8,15 +8,15 @@
 
 Música, chamadas, timer, entregas, rotas e mensagens, a um toque de qualquer tela.
 
-[Baixar](../../releases/latest) · [English](README.md) · [Privacidade](PRIVACIDADE.md) · [Enviar feedback](../../issues/new)
+[Baixar](../../releases/latest) · [Ver o vídeo](docs/pt/video.mp4) · [English](README.md) · [Privacidade](PRIVACIDADE.md) · [Enviar feedback](../../issues/new)
 
 </div>
 
 <p align="center">
-  <img src="docs/music.jpg" alt="Cartão de música" width="24%">
-  <img src="docs/chat.jpg" alt="Cartão de conversa" width="24%">
-  <img src="docs/delivery.jpg" alt="Cartão de entrega" width="24%">
-  <img src="docs/route.jpg" alt="Cartão de rota" width="24%">
+  <img src="docs/pt/music.jpg" alt="Cartão de música" width="24%">
+  <img src="docs/pt/chat.jpg" alt="Cartão de conversa" width="24%">
+  <img src="docs/pt/delivery.jpg" alt="Cartão de entrega" width="24%">
+  <img src="docs/pt/route.jpg" alt="Cartão de rota" width="24%">
 </p>
 <p align="center"><sub>Os celulares são simulados. A ilha neles é desenhada pelo próprio app.</sub></p>
 

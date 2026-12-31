@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/demo.gif" alt="Golden Live Island, for Samsung Galaxy" width="100%">
+<a href="docs/video.mp4"><img src="docs/demo.gif" alt="Golden Live Island, for Samsung Galaxy" width="100%"></a>
 
 # Golden Live Island
 
@@ -8,7 +8,7 @@
 
 Music, calls, timers, deliveries, routes and messages, one tap away from any screen.
 
-[Download](../../releases/latest) · [Português](README.pt-BR.md) · [Privacy](PRIVACY.md) · [Send feedback](../../issues/new)
+[Download](../../releases/latest) · [Watch the video](docs/video.mp4) · [Português](README.pt-BR.md) · [Privacy](PRIVACY.md) · [Send feedback](../../issues/new)
 
 </div>
 
