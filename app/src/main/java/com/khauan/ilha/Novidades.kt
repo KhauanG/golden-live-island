@@ -127,8 +127,12 @@ object Novidades {
         val c = ctx.applicationContext; parar = false; estado.value = Estado.Baixando(v, 0)
         thread(name = "versao") {
             val f = arquivo(c)
-            runCatching { trazer(v, f); conferir(c, f); if (parar) throw InterruptedException(); estado.value = Estado.Instalando(v); instalar(c, f) }
-                .onFailure { f.delete(); estado.value = if (parar) Estado.Nova(v) else Estado.Erro((it as? Erro)?.f ?: Falha.REDE, v) }
+            var n = v
+            // Pergunta de novo antes de baixar: se a publicação foi corrigida, os dados guardados fariam toda tentativa falhar até o dia seguinte.
+            runCatching { n = try { perguntar(c) } catch (e: Erro) { if (e.f == Falha.ESPERAR) v else throw e } ?: run { estado.value = Estado.EmDia; return@thread }
+                if (parar) throw InterruptedException(); estado.value = Estado.Baixando(n, 0)
+                trazer(n, f); conferir(c, f); if (parar) throw InterruptedException(); estado.value = Estado.Instalando(n); instalar(c, f) }
+                .onFailure { f.delete(); estado.value = if (parar) Estado.Nova(n) else Estado.Erro((it as? Erro)?.f ?: Falha.REDE, n) }
         }
     }
     private fun trazer(v: Versao, f: File) {
