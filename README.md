@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/demo.gif" alt="Golden Live Island, for Samsung Galaxy" width="100%">
+
 # Golden Live Island
 
 **A live island around your camera, for Samsung Galaxy.**
@@ -9,6 +11,16 @@ Music, calls, timers, deliveries, routes and messages, one tap away from any scr
 [Download](../../releases/latest) · [Português](README.pt-BR.md) · [Privacy](PRIVACY.md) · [Send feedback](../../issues/new)
 
 </div>
+
+<p align="center">
+  <img src="docs/music.jpg" alt="Music card" width="24%">
+  <img src="docs/chat.jpg" alt="Conversation card" width="24%">
+  <img src="docs/delivery.jpg" alt="Delivery card" width="24%">
+  <img src="docs/route.jpg" alt="Route card" width="24%">
+</p>
+
+<sub>Screens simulated on a Galaxy S25, using the app's real interface.</sub>
+<p align="center"><sub>The phones are simulated. The island on them is drawn by the app itself.</sub></p>
 
 ## What it does
 
