@@ -1,0 +1,5 @@
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="" android:accessibilityFeedbackType="feedbackGeneric"
+    android:canRetrieveWindowContent="true" android:notificationTimeout="200"
+    android:description="@string/acess_desc" android:summary="@string/acess_resumo"
+    android:settingsActivity="com.khauan.ilha.MainActivity" />

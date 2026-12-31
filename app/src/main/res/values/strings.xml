@@ -1,0 +1,4 @@
+<resources>
+    <string name="acess_desc">Draws the island over the status bar and the lock screen. To avoid covering icons, it measures where the clock, notifications, signal and battery are in the status bar. It doesn\'t read what\'s inside your apps. The internet is only used to look for new versions of this app, and nothing the island sees leaves the phone. To hide in videos, games and the apps you choose, it only gets the name of the open app.</string>
+    <string name="acess_resumo">Shows the island around the camera</string>
+</resources>

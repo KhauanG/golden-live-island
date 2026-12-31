@@ -1,0 +1,4 @@
+<resources>
+    <string name="acess_desc">Desenha a ilha por cima da barra de status e da tela de bloqueio. Para não cobrir os ícones, mede a posição do relógio, das notificações, do sinal e da bateria na barra de status. Não lê o conteúdo dos seus aplicativos. A internet só serve para procurar versão nova do app, e nada do que a ilha vê sai do celular. Para sumir em vídeos, jogos e nos aplicativos que você escolher, ela recebe só o nome do aplicativo aberto.</string>
+    <string name="acess_resumo">Mostra a ilha em volta da câmera</string>
+</resources>
