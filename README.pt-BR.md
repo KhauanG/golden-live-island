@@ -18,8 +18,6 @@ Música, chamadas, timer, entregas, rotas e mensagens, a um toque de qualquer te
   <img src="docs/delivery.jpg" alt="Cartão de entrega" width="24%">
   <img src="docs/route.jpg" alt="Cartão de rota" width="24%">
 </p>
-
-<sub>Telas simuladas num Galaxy S25, com a interface real do app.</sub>
 <p align="center"><sub>Os celulares são simulados. A ilha neles é desenhada pelo próprio app.</sub></p>
 
 ## O que ela faz

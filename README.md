@@ -18,8 +18,6 @@ Music, calls, timers, deliveries, routes and messages, one tap away from any scr
   <img src="docs/delivery.jpg" alt="Delivery card" width="24%">
   <img src="docs/route.jpg" alt="Route card" width="24%">
 </p>
-
-<sub>Screens simulated on a Galaxy S25, using the app's real interface.</sub>
 <p align="center"><sub>The phones are simulated. The island on them is drawn by the app itself.</sub></p>
 
 ## What it does
